@@ -1,0 +1,185 @@
+.copy-execution {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.completion-header {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, var(--color-bg-card) 100%);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-success);
+}
+
+.completion-header h2 {
+  font-size: 1.5rem;
+  color: var(--color-success);
+}
+
+.results-summary {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.result-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  min-width: 150px;
+}
+
+.result-stat .stat-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.result-stat .stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.result-stat .stat-label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.result-stat.success .stat-icon,
+.result-stat.success .stat-value {
+  color: var(--color-success);
+}
+
+.result-stat.warning .stat-icon,
+.result-stat.warning .stat-value {
+  color: var(--color-warning);
+}
+
+.result-stat.error .stat-icon,
+.result-stat.error .stat-value {
+  color: var(--color-danger);
+}
+
+/* Failed Files */
+.failed-files {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+}
+
+.failed-files h3 {
+  color: var(--color-danger);
+  margin-bottom: 1rem;
+}
+
+.failed-files ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.failed-files li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+}
+
+.failed-files .file-name {
+  font-family: monospace;
+}
+
+.failed-files .error-msg {
+  color: var(--color-danger);
+}
+
+/* Export Section */
+.export-section {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+}
+
+.export-section h3 {
+  margin-bottom: 0.5rem;
+}
+
+.export-section p {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.export-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Results Table */
+.results-table-container {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+}
+
+.results-table-container h3 {
+  margin-bottom: 1rem;
+}
+
+.results-table-container .results-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.results-table-container .results-table th,
+.results-table-container .results-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.results-table-container .results-table th {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.results-table-container .results-table tr.copied {
+  background: rgba(34, 197, 94, 0.05);
+}
+
+.results-table-container .results-table tr.skipped {
+  background: rgba(245, 158, 11, 0.05);
+}
+
+.results-table-container .results-table tr.failed {
+  background: rgba(239, 68, 68, 0.05);
+}
+
+.error-cell {
+  color: var(--color-danger);
+  font-size: 0.75rem;
+}
+
+.truncation-notice {
+  text-align: center;
+  padding: 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+/* Action Bar */
+.copy-execution .action-bar {
+  justify-content: center;
+}

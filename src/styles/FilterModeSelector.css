@@ -1,0 +1,116 @@
+.filter-mode-selector {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+}
+
+.filter-mode-selector h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.filter-mode-selector.loading,
+.filter-mode-selector.error {
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: 2rem;
+}
+
+.mode-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mode-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--color-border);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.mode-option:hover {
+  border-color: var(--color-secondary);
+}
+
+.mode-option.selected {
+  border-color: var(--color-primary);
+  background: rgba(99, 102, 241, 0.1);
+}
+
+.mode-option input[type="radio"] {
+  margin-top: 0.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.mode-content {
+  flex: 1;
+}
+
+.mode-content h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.mode-content p {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.extension-details {
+  margin-top: 0.75rem;
+}
+
+.extension-details summary {
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.extension-list {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: var(--color-bg-card);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+}
+
+.extension-group {
+  margin-bottom: 0.5rem;
+}
+
+.extension-group:last-child {
+  margin-bottom: 0;
+}
+
+.extension-group strong {
+  color: var(--color-text);
+}
+
+.settings-info {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.info-badge {
+  display: inline-block;
+  padding: 0.125rem 0.5rem;
+  margin-left: 0.5rem;
+  background: var(--color-success);
+  color: white;
+  font-size: 0.625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: var(--radius-sm);
+}
